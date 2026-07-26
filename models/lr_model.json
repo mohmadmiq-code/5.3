@@ -1,0 +1,54 @@
+{
+  "version": "5.3.1",
+  "model": "logistic_regression_light",
+  "chapter": "5",
+  "lesson": "5.3",
+  "features": [
+    "difficulty",
+    "attempts_count",
+    "used_help",
+    "time_spent_sec",
+    "showed_solution",
+    "bkt_mastery"
+  ],
+  "feature_scaling": {
+    "difficulty": "easy=0, medium=0.5, hard=1",
+    "attempts_count": "attempts minus one",
+    "time_spent_sec": "clipped to 300 and divided by 300"
+  },
+  "weights": {
+    "bias": -0.25,
+    "difficulty": -0.35,
+    "attempts_count": -0.2,
+    "used_help": -0.3,
+    "time_spent_sec": 0.12,
+    "showed_solution": -0.4,
+    "bkt_mastery": 1.8
+  },
+  "supported_skills": [
+    "event_formation_classification",
+    "event_union",
+    "event_intersection",
+    "event_difference",
+    "event_complement",
+    "de_morgan_laws",
+    "mutually_exclusive_events",
+    "exhaustive_events",
+    "power_set_count",
+    "probability_axioms",
+    "elementary_event_probability_sum",
+    "equally_likely_probability",
+    "complement_probability",
+    "union_probability",
+    "event_difference_probability",
+    "neither_event_probability",
+    "not_both_probability",
+    "single_event_complement",
+    "union_from_counts",
+    "intersection_from_counts",
+    "first_event_only",
+    "second_event_only",
+    "exactly_one_event",
+    "probability_monotonicity"
+  ]
+}
